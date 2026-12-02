@@ -72,8 +72,7 @@ Arquivo de entrada: `BASE_FINAL.xlsx` (histórico de pedidos, **92.444 linhas ×
 | `CODSUBCATEGORIA` / `NOME_SUBCATEGORIA` | Código e nome da subcategoria |
 | `PESOLIQ` | Peso referente à compra |
 
->  A base contém dados comerciais reais de clientes. Por isso, ela **não é versionada** neste repositório. Veja a seção [Como reproduzir](#-como-reproduzir).
-
+>  A base contém dados comerciais reais de clientes. Por isso, ela **não é versionada** neste repositório. 
 >  Neste projeto, "produto" corresponde a uma **subcategoria** (`CHAVE_SUB`), e "pedido" corresponde a um par único **data + cliente**.
 
 ##  Visão geral da base
@@ -176,13 +175,13 @@ Leitura do Excel com `pandas` e criação de bases auxiliares (clientes, pedidos
 
 **Próximos passos**
 
-- [ ] Incluir variáveis **RFM** (recência, frequência e valor monetário) e `PESOLIQ`.
-- [ ] Rodar o K-means (ou K-medoids) nos vetores originais ou em mais componentes do PCA.
-- [ ] Comparar K via silhueta, Davies-Bouldin e estabilidade entre execuções (`random_state`).
-- [ ] Testar ligação `average` com Jaccard e outros algoritmos (DBSCAN, GMM).
-- [ ] Nomear cada cluster com uma persona de negócio e estimar o faturamento por segmento.
-- [ ] Construir um dashboard (Power BI) com os segmentos para uso do time comercial.
-- [ ] Estender o histórico para 12 meses e acompanhar a migração entre clusters.
+-  Incluir variáveis **RFM** (recência, frequência e valor monetário) e `PESOLIQ`.
+-  Rodar o K-means (ou K-medoids) nos vetores originais ou em mais componentes do PCA.
+-  Comparar K via silhueta, Davies-Bouldin e estabilidade entre execuções (`random_state`).
+-  Testar ligação `average` com Jaccard e outros algoritmos (DBSCAN, GMM).
+-  Nomear cada cluster com uma persona de negócio e estimar o faturamento por segmento.
+-  Construir um dashboard (Power BI) com os segmentos para uso do time comercial.
+-  Estender o histórico para 12 meses e acompanhar a migração entre clusters.
 
 ##  Como reproduzir
 
